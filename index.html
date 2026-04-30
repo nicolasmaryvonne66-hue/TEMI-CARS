@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="TEMI CARS, location de vehicule automobile sans chauffeur a Tinghir."
+    />
+    <title>TEMI CARS | Location de Voitures a Tinghir</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#accueil" aria-label="TEMI CARS accueil">
+        <span class="brand-mark">TC</span>
+        <span>
+          <strong>TEMI CARS</strong>
+          <small>Location automobile</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav">
+        <a href="#flotte">Flotte</a>
+        <a href="#services">Services</a>
+        <a href="#reservation">Reservation</a>
+        <a href="#infos">Infos legales</a>
+      </nav>
+    </header>
+
+    <main id="accueil">
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true">
+          <div class="road"></div>
+          <div class="car-shell">
+            <div class="car-top"></div>
+            <div class="car-body"></div>
+            <div class="car-light"></div>
+            <div class="wheel wheel-left"></div>
+            <div class="wheel wheel-right"></div>
+          </div>
+        </div>
+
+        <div class="hero-content">
+          <p class="eyebrow">Tinghir, Maroc</p>
+          <h1>TEMI CARS</h1>
+          <p class="hero-copy">
+            Location de vehicule automobile sans chauffeur, avec une approche claire,
+            rapide et professionnelle pour vos deplacements a Tinghir et alentours.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#reservation">Demander une voiture</a>
+            <a class="btn btn-secondary" href="#flotte">Voir la flotte</a>
+          </div>
+        </div>
+
+        <aside class="booking-panel" id="reservation" aria-label="Demande de reservation">
+          <div class="panel-head">
+            <span>Reservation rapide</span>
+            <strong>Disponible sur demande</strong>
+          </div>
+          <form class="booking-form">
+            <label>
+              Date de depart
+              <input type="date" name="depart" required />
+            </label>
+            <label>
+              Date de retour
+              <input type="date" name="retour" required />
+            </label>
+            <label>
+              Type de vehicule
+              <select name="vehicule" required>
+                <option value="">Choisir</option>
+                <option>Citadine</option>
+                <option>Sedan</option>
+                <option>SUV</option>
+                <option>Utilitaire</option>
+              </select>
+            </label>
+            <label>
+              Telephone
+              <input type="tel" name="telephone" placeholder="+212 ..." required />
+            </label>
+            <button class="btn btn-primary" type="submit">Envoyer la demande</button>
+            <p class="form-note">Le formulaire prepare votre demande dans votre messagerie.</p>
+          </form>
+        </aside>
+      </section>
+
+      <section class="trust-strip" aria-label="Points forts">
+        <div>
+          <strong>Sans chauffeur</strong>
+          <span>Location souple pour vos trajets</span>
+        </div>
+        <div>
+          <strong>Adresse centrale</strong>
+          <span>N 193 Avenue Biranzarane, Tinghir</span>
+        </div>
+        <div>
+          <strong>SARL AU</strong>
+          <span>Capital social 100 000 DHS</span>
+        </div>
+      </section>
+
+      <section class="section" id="flotte">
+        <div class="section-heading">
+          <p class="eyebrow">Notre flotte</p>
+          <h2>Des voitures pour chaque besoin</h2>
+        </div>
+        <div class="fleet-grid">
+          <article class="vehicle-card">
+            <div class="vehicle-visual city"></div>
+            <h3>Citadine</h3>
+            <p>Pratique pour les trajets urbains, facile a stationner et economique.</p>
+            <span>A partir de 1 jour</span>
+          </article>
+          <article class="vehicle-card">
+            <div class="vehicle-visual sedan"></div>
+            <h3>Sedan</h3>
+            <p>Confortable pour les voyages professionnels, famille et longues distances.</p>
+            <span>Confort premium</span>
+          </article>
+          <article class="vehicle-card">
+            <div class="vehicle-visual suv"></div>
+            <h3>SUV</h3>
+            <p>Plus d'espace, plus de presence, ideal pour explorer la region.</p>
+            <span>Route et montagne</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="section-heading">
+          <p class="eyebrow">Services</p>
+          <h2>Location simple, conditions claires</h2>
+        </div>
+        <div class="service-list">
+          <div>
+            <span>01</span>
+            <h3>Reservation rapide</h3>
+            <p>Envoyez vos dates, le type de vehicule et vos coordonnees.</p>
+          </div>
+          <div>
+            <span>02</span>
+            <h3>Contrat professionnel</h3>
+            <p>Societe immatriculee au RC 671, Tribunal de Tinghir.</p>
+          </div>
+          <div>
+            <span>03</span>
+            <h3>Depart a Tinghir</h3>
+            <p>Retrait ou coordination depuis Avenue Biranzarane selon disponibilite.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section info-section" id="infos">
+        <div class="section-heading">
+          <p class="eyebrow">Informations entreprise</p>
+          <h2>TEMI CARS</h2>
+        </div>
+        <dl class="info-grid">
+          <div>
+            <dt>Activite</dt>
+            <dd>Location de vehicule automobile sans chauffeur</dd>
+          </div>
+          <div>
+            <dt>Adresse</dt>
+            <dd>N 193 Avenue Biranzarane, Tinghir (M), MA</dd>
+          </div>
+          <div>
+            <dt>DUNS Number</dt>
+            <dd>535502573</dd>
+          </div>
+          <div>
+            <dt>RC</dt>
+            <dd>671, Tribunal de Tinghir</dd>
+          </div>
+          <div>
+            <dt>ICE</dt>
+            <dd>002553608000087</dd>
+          </div>
+          <div>
+            <dt>Forme juridique</dt>
+            <dd>Societe a Responsabilite Limitee a Associe Unique</dd>
+          </div>
+          <div>
+            <dt>Capital</dt>
+            <dd>100 000 DHS</dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <strong>TEMI CARS</strong>
+      <span>N 193 Avenue Biranzarane - Tinghir (M)</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
